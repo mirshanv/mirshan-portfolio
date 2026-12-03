@@ -14,12 +14,12 @@ export const site = {
   links: {
     github: "https://github.com/mirshanv",
     // PLACEHOLDER — replace with your real LinkedIn profile URL
-    linkedin: "https://www.linkedin.com/in/your-profile",
+    linkedin: "https://www.linkedin.com/in/mirshan-muhammed-6aa442225/",
     // PLACEHOLDER — replace with your real WhatsApp number (country code + number, digits only)
-    whatsapp: "https://wa.me/910000000000",
+    whatsapp: "https://wa.me/7902275687",
   },
   // PLACEHOLDER — replace with your real email address
-  email: "your.email@example.com",
+  email: "mirshanmuhammed5067@gmail.com",
 } as const;
 
 export const navItems = [
