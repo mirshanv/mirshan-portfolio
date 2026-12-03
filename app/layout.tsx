@@ -67,9 +67,9 @@ export const metadata: Metadata = {
   },
 
   // Add your Google Search Console verification code here
-  // verification: {
-  //   google: "YOUR_GOOGLE_VERIFICATION_CODE",
-  // },
+  verification: {
+    google: "e__RZtcWnXz_8f8hd3c5G4bxyWVqGc6Uk9TdgCRFeyQ",
+  },
 
   openGraph: {
     type: "website",
